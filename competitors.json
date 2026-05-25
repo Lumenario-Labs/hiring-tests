@@ -1,0 +1,34 @@
+[
+  {
+    "article_id": "competitor_001",
+    "url": "https://example.com/best-moisturizer-young-skin",
+    "title": "Best Moisturizers for Young Skin",
+    "meta_description": "A guide to moisturizers for young adults with dry, oily, and sensitive skin.",
+    "html_body": "<h1>Best Moisturizers for Young Skin</h1>\n<p>Choosing a moisturizer depends on your skin type, climate, and routine.</p>\n<h2>Moisturizer for oily skin</h2>\n<p>Oily skin usually does better with lightweight gel or lotion textures.</p>\n<h2>Moisturizer for dry skin</h2>\n<p>Dry skin may need ceramides, fatty acids, and richer creams.</p>\n<h2>Moisturizer for sensitive skin</h2>\n<p>Sensitive skin should avoid fragrance and harsh actives.</p>\n<h2>Non-comedogenic ingredients</h2>\n<p>Non-comedogenic moisturizers are useful for acne-prone users.</p>",
+    "rank": 1
+  },
+  {
+    "article_id": "competitor_002",
+    "url": "https://example.com/night-cream-vs-moisturizer",
+    "title": "Night Cream vs Moisturizer: What Should You Use?",
+    "meta_description": "Understand the difference between night creams and moisturizers.",
+    "html_body": "<h1>Night Cream vs Moisturizer</h1>\n<p>Night creams are often richer, while moisturizers can be used day or night depending on the formula.</p>\n<h2>When to use a night cream</h2>\n<p>A night cream may help if your skin is very dry or mature.</p>\n<h2>When to use a lightweight moisturizer</h2>\n<p>Lightweight moisturizers are better for oily, humid, or acne-prone skin.</p>\n<h2>Common mistakes</h2>\n<p>Using too much product or layering heavy formulas can make skin greasy.</p>",
+    "rank": 2
+  },
+  {
+    "article_id": "competitor_003",
+    "url": "https://example.com/skincare-india-humidity",
+    "title": "How to Choose Moisturizer in Indian Humidity",
+    "meta_description": "Moisturizer tips for hot and humid Indian weather.",
+    "html_body": "<h1>How to Choose Moisturizer in Indian Humidity</h1>\n<p>Humidity changes how moisturizers feel on the skin.</p>\n<h2>Humid weather and sticky skin</h2>\n<p>In humid cities, heavy creams can feel sticky and uncomfortable.</p>\n<h2>Air conditioning and dryness</h2>\n<p>Air conditioning can make skin feel dry even in humid weather.</p>\n<h2>Gel cream vs cream</h2>\n<p>Gel creams often work better for humid Indian climates.</p>",
+    "rank": 3
+  },
+  {
+    "article_id": "competitor_004",
+    "url": "https://example.com/acne-prone-moisturizer",
+    "title": "Moisturizer for Acne-Prone Skin",
+    "meta_description": "How to choose a moisturizer if you get acne or clogged pores.",
+    "html_body": "<h1>Moisturizer for Acne-Prone Skin</h1>\n<p>Acne-prone skin still needs hydration, but texture and ingredients matter.</p>\n<h2>Oil-free moisturizers</h2>\n<p>Oil-free products may suit people who get clogged pores easily.</p>\n<h2>Non-comedogenic products</h2>\n<p>Non-comedogenic products are designed to reduce the chance of pore clogging.</p>\n<h2>Ingredients to avoid</h2>\n<p>Some users may want to avoid heavy oils, fragrance, or irritating actives.</p>",
+    "rank": 4
+  }
+]
